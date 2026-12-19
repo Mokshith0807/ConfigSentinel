@@ -193,13 +193,18 @@ Sensitive keys (`JWT_SECRET`, `DATABASE_PASSWORD`) are permanently masked with t
 
 ---
 
-## AI Development Experience — Using Antigravity
+## AI Development Experience — Using Code0
 
-**Antigravity** served as an agentic pair-programmer, security reviewer, and QA engineer throughout the full lifecycle of ConfigSentinel—turning requirements into a structured, verified MERN application.
+**Code0** served as an AI-powered autonomous development agent, acting as a pair programmer, security reviewer, and QA assistant throughout the full lifecycle of ConfigSentinel — transforming project requirements into a structured, tested, and production-ready MERN application.
 
-### 5 Specific Tasks Completed with Antigravity
-1. **System Architecture & Monorepo Scaffolding**: Designed the clean separation between `client/` and `server/`, configured Mongoose schemas (`User`, `Environment`, `Scan`), JWT/bcrypt auth, Helmet/CORS/rate-limiting middleware, and Multer memory-only file ingestion.
-2. **Zero-Secret-Exposure Parser & Masking Pipeline**: Implemented `configParser.js` and `secretMasker.js` to parse `.json`, `.yaml`, `.yml`, and `.env` safely without execution, strip prototype-pollution keys, detect sensitive keys and embedded URI credentials, and store only SHA-256 fingerprints plus weak-secret flags.
-3. **Cross-Format Comparison, Rule, and Risk Engines**: Built recursive object diffing plus canonical key alignment (`database.host` ↔ `DATABASE_HOST`), authored transparent `CS-SEC-*` and `CS-DRF-*` rules with remediations, and implemented weighted 0–100 deployment risk scoring in `riskAnalyzer.js`.
-4. **DevSecOps React UI & Data Visualization**: Built the full React + Tailwind + Recharts + Lucide interface—including protected routes, environment CRUD, drag-and-drop uploads, tabbed diff explorer, masked config inspector, and JSON report export.
-5. **Automated Integration Testing & Live Browser Verification**: Wrote unit and full-stack HTTP integration tests (`engine.test.js` and `api.test.js`), where Antigravity caught and fixed a subtle Mongoose nested `{ type: String }` schema casting bug on `Scan.sourceSnapshot`, verified the Vite production build, and ran an automated browser walkthrough against `http://localhost:5173` to capture the live screenshots above.
+### 5 Specific Tasks Completed with Code0
+
+1. **System Architecture & Monorepo Scaffolding**: Used Code0 to design and establish the application architecture with a clean separation between `client/` and `server/`. Configured Mongoose schemas (`User`, `Environment`, `Scan`), JWT/bcrypt authentication, Helmet/CORS/rate-limiting middleware, and Multer memory-only file ingestion.
+
+2. **Zero-Secret-Exposure Parser & Masking Pipeline**: Developed `configParser.js` and `secretMasker.js` to securely parse `.json`, `.yaml`, `.yml`, and `.env` files without executing their contents. Implemented prototype-pollution key filtering, sensitive-key detection, embedded URI credential detection, and SHA-256 fingerprint storage with weak-secret flags.
+
+3. **Cross-Format Comparison, Rule, and Risk Engines**: Implemented recursive object comparison and canonical key alignment (`database.host` ↔ `DATABASE_HOST`). Created transparent `CS-SEC-*` and `CS-DRF-*` security and drift-detection rules with remediation recommendations, alongside a weighted 0–100 deployment risk-scoring engine in `riskAnalyzer.js`.
+
+4. **DevSecOps React UI & Data Visualization**: Built the complete React + Tailwind + Recharts + Lucide interface, including protected routes, environment management, drag-and-drop configuration uploads, tabbed diff explorer, masked configuration inspector, and JSON report export.
+
+5. **Automated Integration Testing & Live Browser Verification**: Created unit tests and full-stack HTTP integration tests (`engine.test.js` and `api.test.js`). Used Code0 to identify and resolve a Mongoose nested `{ type: String }` schema-casting issue involving `Scan.sourceSnapshot`, verify the Vite production build, and perform browser-based application walkthroughs against `http://localhost:5173` to validate functionality and capture screenshots.
