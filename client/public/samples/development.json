@@ -1,0 +1,22 @@
+{
+  "NODE_ENV": "development",
+  "PORT": 3000,
+  "DEBUG": true,
+  "AUTH_REQUIRED": false,
+  "HTTPS_ENABLED": false,
+  "CORS_ORIGIN": "http://localhost:5173",
+  "API_VERSION": "1.4.0",
+  "JWT_SECRET": "dev_local_secret_placeholder",
+  "FEATURE_MOCK_PAYMENTS": true,
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "app_dev",
+    "ssl": false,
+    "password": "dev_password_123"
+  },
+  "logging": {
+    "level": "debug",
+    "format": "pretty"
+  }
+}

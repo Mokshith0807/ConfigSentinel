@@ -1,0 +1,18 @@
+NODE_ENV: staging
+PORT: 8080
+DEBUG: false
+AUTH_REQUIRED: true
+HTTPS_ENABLED: true
+CORS_ORIGIN: https://staging.configsentinel.dev
+API_VERSION: 1.4.2
+JWT_SECRET: stg_9f8e7d6c5b4a3210fedcba9876543210
+RATE_LIMIT_ENABLED: true
+database:
+  host: staging-pg.internal
+  port: 5432
+  name: app_staging
+  ssl: true
+  password: Stg_Strong_Db_Password_98765!
+logging:
+  level: info
+  format: json

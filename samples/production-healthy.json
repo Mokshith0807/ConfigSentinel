@@ -1,0 +1,23 @@
+{
+  "NODE_ENV": "production",
+  "PORT": 8080,
+  "DEBUG": false,
+  "AUTH_REQUIRED": true,
+  "HTTPS_ENABLED": true,
+  "CORS_ORIGIN": "https://app.configsentinel.io",
+  "API_VERSION": "1.4.2",
+  "JWT_SECRET": "prd_4c91f38e72a149d0bc219f8d726a55118e9b",
+  "RATE_LIMIT_ENABLED": true,
+  "HELMET_ENABLED": true,
+  "database": {
+    "host": "prod-pg-cluster.internal",
+    "port": 5432,
+    "name": "app_production",
+    "ssl": true,
+    "password": "Prd_92!kLm#84zQ_StrongVaultSecret"
+  },
+  "logging": {
+    "level": "warn",
+    "format": "json"
+  }
+}
